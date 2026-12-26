@@ -504,7 +504,7 @@ void ShowBarContextMenu(const AppMenuEnv& env, POINT pt)
     entries.push_back({Tr(L"Desktop Widgets"), CmdWidgetsModule, widgetsOn});
     entries.push_back({Tr(L"Stage Manager"), CmdStage, stageOn});
     entries.push_back({});
-    entries.push_back({Tr(L"Quit Atrium"), CmdExit});
+    entries.push_back({Tr(L"Quit GlassTide"), CmdExit});
     env.menu->Open(std::move(entries), pt, BarMenuPlace(env.activeBar(), false), [env](int cmd) {
         switch (cmd) {
         case CmdResumeGamePause:

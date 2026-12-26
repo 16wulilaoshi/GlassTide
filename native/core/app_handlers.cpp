@@ -144,7 +144,7 @@ void HandleTrayCallback(WPARAM w, LPARAM l)
         HMENU menu = CreatePopupMenu();
         if (!menu)
             return;
-        AppendMenuW(menu, MF_STRING, 1, Tr(L"Quit Atrium"));
+        AppendMenuW(menu, MF_STRING, 1, Tr(L"Quit GlassTide"));
         SetForegroundWindow(g_app.host);
         const UINT choice = TrackPopupMenuEx(menu, TPM_RETURNCMD | TPM_RIGHTBUTTON | TPM_NONOTIFY, at.x, at.y, g_app.host, nullptr);
         DestroyMenu(menu);

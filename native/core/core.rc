@@ -1,5 +1,6 @@
 #include <winres.h>
 #include "resource.h"
+#pragma code_page(65001)
 
 LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
 
@@ -17,12 +18,12 @@ BEGIN
         BLOCK "080404b0"
         BEGIN
             VALUE "CompanyName", "Atrium contributors"
-            VALUE "FileDescription", "Atrium"
+            VALUE "FileDescription", L"璃汐 GlassTide"
             VALUE "FileVersion", "3.3.0"
             VALUE "InternalName", "Atrium"
             VALUE "LegalCopyright", "MIT License"
             VALUE "OriginalFilename", "Atrium.exe"
-            VALUE "ProductName", "Atrium"
+            VALUE "ProductName", L"璃汐 GlassTide"
             VALUE "ProductVersion", "3.3.0"
         END
     END

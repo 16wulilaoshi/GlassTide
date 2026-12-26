@@ -125,7 +125,7 @@ void ControlCenter::OpenUri(const wchar_t* uri)
     ShellLaunchAsync(std::move(req));
 }
 
-ControlCenter::ControlCenter(HINSTANCE instance) : surface_(instance, L"Atrium Control Center", true), stopEvent_(CreateEventW(nullptr, TRUE, FALSE, nullptr))
+ControlCenter::ControlCenter(HINSTANCE instance) : surface_(instance, L"璃汐 GlassTide · 控制中心", true), stopEvent_(CreateEventW(nullptr, TRUE, FALSE, nullptr))
 {
     preferencesWritable_ = ReadDeckValue(DataDirectory(), L"\\deck-preferences.txt", preferencesOnDisk_) &&
                            (preferencesOnDisk_.empty() || preferences_.Load(preferencesOnDisk_));

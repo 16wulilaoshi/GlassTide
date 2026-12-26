@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/preview/mark.svg" width="52" alt=""> GlassCenter
+  <img src="docs/preview/mark.svg" width="52" alt=""> 璃汐 GlassTide
 </h1>
 
 <p align="center">
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/16wulilaoshi/GlassCenter/releases/download/v0.1.0-preview.1/GlassCenter-win-x64.zip"><strong>下载 Windows x64 免安装版 ↓</strong></a>　·　
-  <a href="https://github.com/16wulilaoshi/GlassCenter/releases/tag/v0.1.0-preview.1">预览版说明</a>　·　
+  <a href="https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.2/GlassTide-win-x64.zip"><strong>下载 Windows x64 免安装版 ↓</strong></a>　·　
+  <a href="https://github.com/16wulilaoshi/GlassTide/releases/tag/v0.1.0-preview.2">预览版说明</a>　·　
   <a href="#快速开始">快速开始</a>　·　
   <a href="#从源码构建">构建指南</a>
 </p>
@@ -36,10 +36,10 @@
 
 ## 快速开始
 
-1. 下载 [Windows 11 x64 免安装包](https://github.com/16wulilaoshi/GlassCenter/releases/download/v0.1.0-preview.1/GlassCenter-win-x64.zip)，完整解压，保持 `Atrium.exe` 和 `locales` 在同一目录。本预览版未签名，下载后可[核对 SHA-256](https://github.com/16wulilaoshi/GlassCenter/releases/download/v0.1.0-preview.1/SHA256SUMS.txt)。
-2. 先退出其他 Atrium 实例，再双击 `Atrium.exe`。无需管理员权限或 Windhawk，不替换系统任务栏，不安装驱动、字体或系统服务。
+1. 下载 [Windows 11 x64 免安装包](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.2/GlassTide-win-x64.zip)，完整解压，保持 `Atrium.exe` 和 `locales` 在同一目录。本预览版未签名，下载后可[核对 SHA-256](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.2/SHA256SUMS.txt)。
+2. 先退出旧版璃汐或其他 Atrium 实例，再双击 `Atrium.exe`。无需管理员权限或 Windhawk，不替换系统任务栏，不安装驱动、字体或系统服务。
 3. 悬停或单击主屏任务栏的 **网络 / 音量** 图标打开面板。默认移出半秒后收起，从图标移向面板时不会误关。按 <kbd>Win</kbd> + <kbd>A</kbd> 仍可打开系统快速设置。
-4. 若全屏遮挡或任务栏定制影响定位，可左键点击托盘的「Atrium · 控制中心」，或再次双击同一路径的程序。右键托盘图标可退出。程序不会添加开机启动项，退出后可直接移除软件目录。
+4. 若全屏遮挡或任务栏定制影响定位，可左键点击托盘的「璃汐 GlassTide · 控制中心」，或再次双击同一路径的程序。右键托盘图标选择「退出璃汐 GlassTide」。程序不会添加开机启动项，退出后可直接移除软件目录。
 
 ## 个性化
 
@@ -62,6 +62,8 @@
 </details>
 
 ## 兼容性和隐私
+
+> **从旧版升级**：璃汐保留原来的启动文件名和数据目录。退出旧版后再解压新版，仍然双击 `Atrium.exe`，原有应用、布局、缩放和偏好无需迁移。
 
 - 默认数据目录：`%LOCALAPPDATA%\Atrium-GlassCenter-Community`。不自带任何人的应用快捷方式或配置。不要公开本机数据目录、日志、转储或带有音乐和账号信息的截图。换机器请重新添加本机应用。
 - 为识别网络与音量位置，程序会查询 Explorer 的辅助功能信息并处理这两个图标的鼠标操作。应用选择器会枚举本机应用和快捷方式。亮度、无线功能及音频控制取决于系统和硬件支持。
@@ -117,6 +119,6 @@ cmake --build build --config Release --target atrium_core --parallel 2
 
 ## 来源与许可
 
-GlassCenter 是 [Atrium Desktop v3.3.0](https://github.com/wynter-yaxley/atrium-desktop/tree/3b4d6c652678f12058641a01b257fe44728778d1) 的独立社区分支，非上游官方发行版。代码及修改按 [MIT 许可](LICENSE) 提供，保留上游版权声明。详见 [来源说明](NOTICE.md)。
+璃汐 GlassTide 是 [Atrium Desktop v3.3.0](https://github.com/wynter-yaxley/atrium-desktop/tree/3b4d6c652678f12058641a01b257fe44728778d1) 的独立社区分支，非上游官方发行版。代码及修改按 [MIT 许可](LICENSE) 提供，保留上游版权声明。详见 [来源说明](NOTICE.md)。
 
 界面图由社区版原生绘制代码离屏渲染，使用示例背景、网络名称和媒体信息。动图用项目的水滴算法和玻璃着色器渲染，使用模拟拖动轨迹，以 0.55 倍速展示局部效果。
