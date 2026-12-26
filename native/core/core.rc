@@ -4,7 +4,7 @@
 
 LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
 
-IDI_ATRIUM ICON "../../assets/atrium.ico"
+IDI_ATRIUM ICON "../../assets/GlassTide.ico"
 501 RCDATA "public_defaults.json"
 
 VS_VERSION_INFO VERSIONINFO
