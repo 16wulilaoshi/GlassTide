@@ -4,14 +4,16 @@
 
 <h1 align="center">璃汐 GlassTide</h1>
 
+<p align="center"><strong>简体中文</strong> / <a href="README.en.md">English</a></p>
+
 <p align="center">
   <strong>Windows 11 液态玻璃控制中心</strong><br>
   鼠标在任务栏的网络或音量图标上停半秒，就能切歌、调亮度、打开常用应用。
 </p>
 
 <p align="center">
-  <a href="https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.3/GlassTide-win-x64.zip"><strong>下载 Windows x64 免安装版 ↓</strong></a>　·　
-  <a href="https://github.com/16wulilaoshi/GlassTide/releases/tag/v0.1.0-preview.3">预览版说明</a>　·　
+  <a href="https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0/GlassTide-win-x64.zip"><strong>下载 v0.1.0 · Windows x64 免安装版 ↓</strong></a>　·　
+  <a href="https://github.com/16wulilaoshi/GlassTide/releases/tag/v0.1.0">正式版说明</a>　·　
   <a href="#快速开始">快速开始</a>　·　
   <a href="#从源码构建">构建指南</a>
 </p>
@@ -38,7 +40,7 @@
 
 ## 快速开始
 
-1. 下载 [Windows 11 x64 免安装包](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.3/GlassTide-win-x64.zip)，完整解压，保持 `Atrium.exe` 和 `locales` 在同一目录。本预览版未签名，下载后可[核对 SHA-256](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0-preview.3/SHA256SUMS.txt)。
+1. 下载 [Windows 11 x64 免安装包](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0/GlassTide-win-x64.zip)，完整解压，保持 `Atrium.exe` 和 `locales` 在同一目录。本版本未进行代码签名，下载后可[核对 SHA-256](https://github.com/16wulilaoshi/GlassTide/releases/download/v0.1.0/SHA256SUMS.txt)。
 2. 先退出旧版璃汐或其他 Atrium 实例，再双击 `Atrium.exe`。无需管理员权限或 Windhawk，不替换系统任务栏，不安装驱动、字体或系统服务。
 3. 悬停或单击主屏任务栏的 **网络 / 音量** 图标打开面板。默认移出半秒后收起，从图标移向面板时不会误关。按 <kbd>Win</kbd> + <kbd>A</kbd> 仍可打开系统快速设置。
 4. 若全屏遮挡或任务栏定制影响定位，可左键点击托盘的「璃汐 GlassTide · 控制中心」，或再次双击同一路径的程序。右键托盘图标选择「退出璃汐 GlassTide」。程序不会添加开机启动项，退出后可直接移除软件目录。
@@ -117,7 +119,7 @@ cmake --build build --config Release --target atrium_core --parallel 2
 
 ## 反馈与贡献
 
-提交问题请写明 Windows 版本、显示缩放与屏幕数量、任务栏是否自动隐藏、所选手感、复现步骤和预期结果。媒体问题请说明播放器名称、版本和窗口状态，无需提供个人歌曲或日志。提交界面改动前请执行 `-Test` 并检查不同 DPI、反向拖动与取消编辑。请勿提交本机数据、未授权资源或第三方凭据。
+[提交问题](https://github.com/16wulilaoshi/GlassTide/issues/new)时请写明 Windows 版本、显示缩放与屏幕数量、任务栏是否自动隐藏、所选手感、复现步骤和预期结果。媒体问题请说明播放器名称、版本和窗口状态，无需提供个人歌曲或日志。提交界面改动前请执行 `-Test` 并检查不同 DPI、反向拖动与取消编辑。请勿提交本机数据、未授权资源或第三方凭据。
 
 ## 来源与许可
 
